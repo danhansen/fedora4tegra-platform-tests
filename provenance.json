@@ -1,0 +1,13 @@
+{
+  "origin_repository": "integration",
+  "origin_commit": "6335d756647841df971e9edd21f7a2658a2e5c4b",
+  "origin_path": "tools/xavier/poc/tests/ethernet",
+  "imported_git_blobs": {
+    "audit.py": "ef7ae91428cca96018d6448a5f8e089d69bb369b",
+    "pressure.py": "867a9a0dfeb40957cc0f44105738bd33862bc22e",
+    "run.py": "6329534f3f0945074bad4eb2e9de97dfbb7fda00",
+    "test-audit.py": "e1c6781b17fcdf687b0cea25b0d13605651018b9",
+    "test-metrics.py": "2ec392e0c35bc19acfcecc9c5fa1a60eb10a07ec"
+  },
+  "note": "Original source history remains in integration. Subsequent test changes are separate normal commits; historical hardware results do not qualify a new RPM image."
+}
